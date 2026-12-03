@@ -44,10 +44,10 @@ gap> Codeword("123", 5, GF(4));
 ##
 ## the [35,9,14] table entry carried a truncated construction, so asking for
 ## the code raised "no method found" instead of reporting the gap
+## Fixed the construction instead... -JEF
 ##
 gap> BestKnownLinearCode(35,9);
-Code not yet in library
-fail
+a linear [35,9,14]9..16 extended code
 
 ##
 ## BCHDecoder assumed a narrow sense code and bailed out to Decode for any
