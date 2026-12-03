@@ -193,10 +193,14 @@ if YouWantThisCode(  34,  12,  12, "Sh1" ) then
 ], 2]];
 fi;
 if YouWantThisCode(  35,   9,  14, "Pi" ) then
-	# the quasi-cyclic code this was built from was never recorded, and an
-	# empty argument list made BestKnownLinearCode fail with "no method
-	# found" rather than report the gap
-	GUAVA_TEMP_VAR := false;
+	GUAVA_TEMP_VAR := [ExtendedCode, 
+	[
+		[AugmentedCode, 
+			[ 
+				[QuasiCyclicCode,[[x^11 + x^9 + x^8 + x^7 + x^4 + x^3 + x^2 + 1, x^15 + x^14 + x^13 + x^12 + x^11 + x^10 + x^8 + x^6 + x^5 + x^3 + x^2 + 1], 17, GF(2)]], 
+				[Codeword, [x^16 + x^15 + x^14 + x^13 + x^12 + x^11 + x^10 + x^9 + x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1, 34, GF(2)]]
+			] 
+	] ] ];
 fi;
 if YouWantThisCode(  36,   8,  16, "DHM" ) then
 	GUAVA_TEMP_VAR := [GeneratorMatCode, [Z(2)*[
@@ -309,10 +313,30 @@ if YouWantThisCode(  39,  10,  15, "X" ) then
 ], 2]];
 fi;
 if YouWantThisCode(  39,  12,  14, "BE" ) then
-	GUAVA_TEMP_VAR := false;
+	GUAVA_TEMP_VAR := [GeneratorMatCode, [Z(2)*[
+[ 1,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,1,0,1,0,0,0,1,1,1,0,0,1,1,1,1,1,1,0,1,0,0 ],
+[ 0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,1,0,1,1,1,0,0,0,1,0,0,1,1,1,0,1,1,1 ],
+[ 0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,1,1,0,1,0,0,1,0,1,0,1,0,1,1,1,1,0,1,0,1,0 ],
+[ 0,0,0,1,0,0,0,0,0,0,0,1,0,0,1,1,1,0,1,1,1,1,0,0,1,0,0,1,0,1,0,0,0,1,1,0,0,0,0 ],
+[ 0,0,0,0,1,0,0,0,0,0,0,1,0,1,0,1,1,1,1,0,1,0,1,1,0,0,0,0,0,1,1,0,0,0,1,0,0,0,1 ],
+[ 0,0,0,0,0,1,0,0,0,0,0,0,0,1,1,0,0,1,0,1,1,1,1,1,0,1,1,0,0,0,1,0,1,0,0,1,1,1,0 ],
+[ 0,0,0,0,0,0,1,0,0,0,0,1,0,1,1,0,0,1,1,0,1,1,0,0,1,0,1,1,0,1,0,0,1,0,0,1,0,1,1 ],
+[ 0,0,0,0,0,0,0,1,0,0,0,1,0,1,1,1,0,1,1,1,0,1,0,1,0,1,0,1,1,1,1,1,1,1,0,0,0,1,1 ],
+[ 0,0,0,0,0,0,0,0,1,0,0,1,0,0,1,1,1,1,0,1,0,0,1,1,1,1,0,0,1,0,0,0,0,0,1,0,0,1,0 ],
+[ 0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,0,1,1,0,1,1,1,1,1,1,0,1,1,1,1,1,1,0,1,1,1,0,0 ],
+[ 0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,1,1,0,0,1,1,0,1,0,1,1,1,1,0,1,1 ],
+[ 0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,0,1,0,1,0,1,0,1,1,1,0,0,0,0,1,0,0,1,1,0,1,1 ]
+], 2]];
 fi;
 if YouWantThisCode(  42,   7,  19, "vT1" ) then
-	GUAVA_TEMP_VAR := false;
+	GUAVA_TEMP_VAR := [QuasiCyclicCode,[ [
+PolyCodeword( Codeword("1000000") ),
+PolyCodeword( Codeword("1100000") ),
+PolyCodeword( Codeword("1011000") ),
+PolyCodeword( Codeword("1010100") ),
+PolyCodeword( Codeword("1111100") ),
+PolyCodeword( Codeword("1110110") )], 7, GF(2) ]
+	];
 fi;
 if YouWantThisCode(  42,   8,  18, "BZ" ) then
 	GUAVA_TEMP_VAR := false;
