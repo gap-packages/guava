@@ -197,10 +197,13 @@ if YouWantThisCode(  35,   9,  14, "Pi" ) then
 	[
 		[AugmentedCode, 
 			[ 
-				[QuasiCyclicCode,[[x^11 + x^9 + x^8 + x^7 + x^4 + x^3 + x^2 + 1, x^15 + x^14 + x^13 + x^12 + x^11 + x^10 + x^8 + x^6 + x^5 + x^3 + x^2 + 1], 17, GF(2)]], 
-				[Codeword, [x^16 + x^15 + x^14 + x^13 + x^12 + x^11 + x^10 + x^9 + x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1, 34, GF(2)]]
+				[QuasiCyclicCode,[ [
+					PolyCodeword( Codeword("10111001110100000") ),
+					PolyCodeword( Codeword("10110110101111110") )], 17, GF(2) ]], 
+				  PolyCodeword( Codeword("1111111111111111100000000000000000", GF(2) )) 
+			]
 			] 
-	] ] ];
+	] ];
 fi;
 if YouWantThisCode(  36,   8,  16, "DHM" ) then
 	GUAVA_TEMP_VAR := [GeneratorMatCode, [Z(2)*[
