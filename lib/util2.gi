@@ -475,3 +475,42 @@ function(s, n)
  od;
  return Codeword(v,n,GF(2));
 end);
+
+
+InstallMethod(PackRowsHex, "a binary matrix", true, [IsMatrix], 0,
+function(M)
+    local one;
+    one := Z(2)^0;
+    return List(M, function(row)
+        local val, x;
+        val := 0;
+        for x in row do
+            val := val * 2;
+            if (x = one or x = 1) then
+                val:= val+1;
+            fi;
+        od;
+        return HexStringInt(val);
+    end);
+end);
+
+InstallMethod(UnpackRowsHex, "list of hex strings, number of cols", true, [IsList, IsInt], 0,
+function(hexList, c)
+    local zero, one, M;
+    zero := 0 * Z(2);
+    one := Z(2)^0;
+    M := List(hexList, function(h)
+        local val, row, j;
+        val := IntHexString(h);
+        row := ListWithIdenticalEntries(c, zero);
+        for j in [c, c - 1 .. 1] do
+            if RemInt(val, 2) = 1 then
+                row[j] := one;
+            fi;
+            val := QuoInt(val, 2);
+        od;
+        return row;
+    end);
+    ConvertToMatrixRep(M, 2);
+    return M;
+end);

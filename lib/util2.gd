@@ -122,3 +122,20 @@ DeclareOperation("VandermondeMat", [IsList, IsInt]);
 
 DeclareOperation("SupportToCodeword", [IsSet, IsInt]);
 
+#############################################################################
+##
+#F  PackRowsHex( <m> ) . . . . . . . . . compact rep of a binary matrix 
+##
+##  Returns a list of hexadecimal strings encoding the rows of <m>
+##
+
+DeclareOperation("PackRowsHex", [IsMatrix]);
+
+#############################################################################
+##
+#F  UnpackRowsHex( <L> , <c> ) . . . . . . . . . extract binary matrix from compact rep 
+##
+##  Returns a binary matrix from a list of hexadecimal strings encoding its rows.
+##
+
+DeclareOperation("UnpackRowsHex", [IsList, IsInt]);
