@@ -342,7 +342,8 @@ PolyCodeword( Codeword("1110110") )], 7, GF(2) ]
 	];
 fi;
 if YouWantThisCode(  42,   8,  18, "BZ" ) then
-	GUAVA_TEMP_VAR := false;
+	GUAVA_TEMP_VAR := [GeneratorMatCode, [UnpackRowsHex([ "203DC176921", "1005AC51BE5", "80E1B9B997", "40E88A7739", "22081EBDF4", "11C70F3E66", "B80FFC078", 
+  "43FFFFF80" ], 42), GF(2)]];
 fi;
 if YouWantThisCode(  42,  21,  10, "QR" ) then
 	GUAVA_TEMP_VAR := [GeneratorMatCode, [Z(2)^0*[
