@@ -143,3 +143,11 @@ true
 ##
 gap> MinimumDistance(BestKnownLinearCode(39,7));
 17
+
+##
+## testing the inclusion of an optimal code in the table via new hex-packed form.
+##
+gap> C:=BestKnownLinearCode(42,8);
+a linear [42,8,18]13..19 code defined by generator matrix over GF(2)
+gap> MinimumDistance(C);
+18
