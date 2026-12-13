@@ -411,7 +411,7 @@ function(Sz, q, info)
     ##LR - This trick is not yet working in GAP4.  Until it does,
         ##  the tables will not be printed to the file.
     if info then Print("\nSaving the bound tables...\n"); fi;
-    file := Filename( DirectoriesPackageLibrary("guava", "tbl"),
+    file := Filename( DirectoriesPackageLibrary("guava", "tbl")[1],
                          Concatenation("bdtable",String(q),".g") );
     stream := OutputTextFile( file, true );
     SetPrintFormattingStatus( stream, false ); # disable automatic line breaks
