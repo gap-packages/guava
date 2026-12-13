@@ -10,7 +10,7 @@
 #
 gap> START_TEST("guava07.tst");
 
-# doc/guava.xml:9886-9893
+# doc/chapters.xml:9699-9706
 gap> UpperBoundSingleton(4, 3, 5);
 25
 gap> C := ReedSolomonCode(4,3);; Size(C);
@@ -18,7 +18,7 @@ gap> C := ReedSolomonCode(4,3);; Size(C);
 gap> IsMDSCode(C);
 true
 
-# doc/guava.xml:9930-9937
+# doc/chapters.xml:9743-9750
 gap> UpperBoundHamming( 15, 3, 2 );
 2048
 gap> C := HammingCode( 4, GF(2) );
@@ -26,13 +26,13 @@ a linear [15,11,3]1 Hamming (4,2) code over GF(2)
 gap> Size( C );
 2048
 
-# doc/guava.xml:9957-9962
+# doc/chapters.xml:9770-9775
 gap> UpperBoundJohnson( 13, 5 );
 77
 gap> UpperBoundHamming( 13, 5, 2);    # in this case the Johnson bound is better
 89
 
-# doc/guava.xml:9987-9996
+# doc/chapters.xml:9800-9809
 gap> UpperBoundPlotkin( 15, 7, 2 );
 32
 gap> C := BCHCode( 15, 7, GF(2) );
@@ -42,7 +42,7 @@ gap> Size(C);
 gap> WeightDistribution(C);
 [ 1, 0, 0, 0, 0, 0, 0, 15, 15, 0, 0, 0, 0, 0, 0, 1 ]
 
-# doc/guava.xml:10020-10027
+# doc/chapters.xml:9833-9840
 gap> UpperBoundPlotkin( 16, 3, 2 );
 12288
 gap> UpperBoundElias( 16, 3, 2 );
@@ -50,7 +50,7 @@ gap> UpperBoundElias( 16, 3, 2 );
 gap> UpperBoundElias( 20, 10, 3 );
 16255
 
-# doc/guava.xml:10045-10052
+# doc/chapters.xml:9858-9865
 gap> UpperBoundGriesmer( 13, 5, 2 );
 64
 gap> UpperBoundGriesmer( 18, 9, 2 );       # the maximum number of words for a linear code is 8
@@ -58,19 +58,19 @@ gap> UpperBoundGriesmer( 18, 9, 2 );       # the maximum number of words for a l
 gap> Size( PuncturedCode( HadamardCode( 20, 1 ) ) );       # this non-linear code has 20 elements
 20
 
-# doc/guava.xml:10077-10082
+# doc/chapters.xml:9890-9895
 gap> IsGriesmerCode( HammingCode( 3, GF(2) ) );
 true
 gap> IsGriesmerCode( BCHCode( 17, 2, GF(2) ) );
 false
 
-# doc/guava.xml:10112-10117
+# doc/chapters.xml:9925-9930
 gap> UpperBound( 10, 3, 2 );
 85
 gap> UpperBound( 25, 9, 8 );
 1211778792827540
 
-# doc/guava.xml:10137-10144
+# doc/chapters.xml:9950-9957
 gap> C := BCHCode( 45, 7 );
 a cyclic [45,23,7..9]6..16 BCH code, delta=7, b=1 over GF(2)
 gap> LowerBoundMinimumDistance( C );     # designed distance is lower bound for minimum distance
@@ -78,7 +78,7 @@ gap> LowerBoundMinimumDistance( C );     # designed distance is lower bound for 
 gap> LowerBoundMinimumDistance( 45, 23, GF(2) );
 10
 
-# doc/guava.xml:10168-10181
+# doc/chapters.xml:9981-9994
 gap> LowerBoundGilbertVarshamov(24,8,2);
 64
 gap> LowerBoundGilbertVarshamov(7,3,2);
@@ -92,20 +92,20 @@ gap> LowerBoundMinimumDistance(3,3,2);
 gap> LowerBoundGilbertVarshamov(25,10,2);
 16
 
-# doc/guava.xml:10208-10213
+# doc/chapters.xml:10021-10026
 gap> LowerBoundSpherePacking(3,2,2);
 2
 gap> LowerBoundSpherePacking(3,3,2);
 1
 
-# doc/guava.xml:10241-10247
+# doc/chapters.xml:10054-10060
 gap> C := BCHCode( 45, 7 );;
 gap> UpperBoundMinimumDistance( C );
 9
 gap> UpperBoundMinimumDistance( 45, 23, GF(2) );
 10
 
-# doc/guava.xml:10285-10301
+# doc/chapters.xml:10098-10114
 gap> bounds := BoundsMinimumDistance( 7, 3 );; DisplayBoundsInfo( bounds ); # The lower bound is equal to the upper bound, so a code with these parameters is optimal.
 an optimal linear [7,3,d] code over GF(2) has d=4
 ------------------------------------------------------------------------------
@@ -122,13 +122,13 @@ U: a cyclic [4,3,2]1 dual code of
    a cyclic [4,1,4]2 repetition code over GF(2)
 V: a cyclic [4,1,4]2 repetition code over GF(2)
 
-# doc/guava.xml:10336-10341
+# doc/chapters.xml:10149-10154
 gap> BoundsCoveringRadius( BCHCode( 17, 3, GF(2) ) );
 [ 3, 4 ]
 gap> BoundsCoveringRadius( HammingCode( 5, GF(2) ) );
 [ 1 ]
 
-# doc/guava.xml:10455-10463
+# doc/chapters.xml:10268-10276
 gap> C:=BestKnownLinearCode(10,5,GF(2));
 a linear [10,5,4]2..4 shortened code
 gap> ExhaustiveSearchCoveringRadius(C);
@@ -137,7 +137,7 @@ Trying 3 ...
 gap> CoveringRadius(C);
 3
 
-# doc/guava.xml:10484-10491
+# doc/chapters.xml:10297-10304
 gap> C:=BestKnownLinearCode(10,5,GF(2));
 a linear [10,5,4]2..4 shortened code
 gap> GeneralLowerBoundCoveringRadius(C);
@@ -145,7 +145,7 @@ gap> GeneralLowerBoundCoveringRadius(C);
 gap> CoveringRadius(C);
 3
 
-# doc/guava.xml:10510-10517
+# doc/chapters.xml:10323-10330
 gap> C:=BestKnownLinearCode(10,5,GF(2));
 a linear [10,5,4]2..4 shortened code
 gap> GeneralUpperBoundCoveringRadius(C);
@@ -153,7 +153,7 @@ gap> GeneralUpperBoundCoveringRadius(C);
 gap> CoveringRadius(C);
 3
 
-# doc/guava.xml:10543-10554
+# doc/chapters.xml:10356-10367
 gap> C:=BestKnownLinearCode(10,5,GF(2));
 a linear [10,5,4]2..4 shortened code
 gap> Size(C);
@@ -165,7 +165,7 @@ gap> LowerBoundCoveringRadiusSphereCovering(10,32,GF(2),false);
 gap> LowerBoundCoveringRadiusSphereCovering(10,3,GF(2),true);
 6
 
-# doc/guava.xml:10589-10600
+# doc/chapters.xml:10402-10413
 gap> C:=BestKnownLinearCode(10,5,GF(2));
 a linear [10,5,4]2..4 shortened code
 gap> Size(C);
@@ -177,7 +177,7 @@ gap> LowerBoundCoveringRadiusVanWee1(10,32,GF(2),false);
 gap> LowerBoundCoveringRadiusVanWee1(10,3,GF(2),true);
 6
 
-# doc/guava.xml:10642-10653
+# doc/chapters.xml:10455-10466
 gap> C:=BestKnownLinearCode(10,5,GF(2));
 a linear [10,5,4]2..4 shortened code
 gap> Size(C);
@@ -189,7 +189,7 @@ gap> LowerBoundCoveringRadiusVanWee2(10,32,false);
 gap> LowerBoundCoveringRadiusVanWee2(10,3,true);
 7
 
-# doc/guava.xml:10699-10710
+# doc/chapters.xml:10512-10523
 gap> C:=BestKnownLinearCode(10,5,GF(2));
 a linear [10,5,4]2..4 shortened code
 gap> Size(C);
@@ -201,7 +201,7 @@ gap> LowerBoundCoveringRadiusCountingExcess(10,32,false);
 gap> LowerBoundCoveringRadiusCountingExcess(10,3,true);
 7
 
-# doc/guava.xml:10751-10762
+# doc/chapters.xml:10564-10575
 gap> C:=BestKnownLinearCode(10,5,GF(2));
 a linear [10,5,4]2..4 shortened code
 gap> Size(C);
@@ -213,7 +213,7 @@ gap> LowerBoundCoveringRadiusEmbedded1(10,32,false);
 gap> LowerBoundCoveringRadiusEmbedded1(10,3,true);
 7
 
-# doc/guava.xml:10803-10814
+# doc/chapters.xml:10616-10627
 gap> C:=BCHCode(15,7,GF(2));
 a cyclic [15,5,7]5 BCH code, delta=7, b=1 over GF(2)
 gap> Size(C);
@@ -225,7 +225,7 @@ gap> LowerBoundCoveringRadiusEmbedded2(10,32,false);
 gap> LowerBoundCoveringRadiusEmbedded2(10,3,true);
 7
 
-# doc/guava.xml:10837-10844
+# doc/chapters.xml:10650-10657
 gap> C:=BCHCode(15,7,GF(2));
 a cyclic [15,5,7]5 BCH code, delta=7, b=1 over GF(2)
 gap> CoveringRadius(C);
@@ -233,7 +233,7 @@ gap> CoveringRadius(C);
 gap> LowerBoundCoveringRadiusInduction(15,6);
 7
 
-# doc/guava.xml:10866-10873
+# doc/chapters.xml:10679-10686
 gap> C:=BCHCode(15,7,GF(2));
 a cyclic [15,5,7]5 BCH code, delta=7, b=1 over GF(2)
 gap> CoveringRadius(C);
@@ -241,7 +241,7 @@ gap> CoveringRadius(C);
 gap> UpperBoundCoveringRadiusRedundancy(C);
 10
 
-# doc/guava.xml:10894-10901
+# doc/chapters.xml:10707-10714
 gap> C:=BCHCode(15,7,GF(2));
 a cyclic [15,5,7]5 BCH code, delta=7, b=1 over GF(2)
 gap> CoveringRadius(C);
@@ -249,7 +249,7 @@ gap> CoveringRadius(C);
 gap> UpperBoundCoveringRadiusDelsarte(C);
 5
 
-# doc/guava.xml:10930-10937
+# doc/chapters.xml:10743-10750
 gap> C:=BCHCode(15,7,GF(2));
 a cyclic [15,5,7]5 BCH code, delta=7, b=1 over GF(2)
 gap> CoveringRadius(C);
@@ -257,7 +257,7 @@ gap> CoveringRadius(C);
 gap> UpperBoundCoveringRadiusStrength(C);
 7
 
-# doc/guava.xml:10957-10964
+# doc/chapters.xml:10770-10777
 gap> C:=BCHCode(15,7,GF(2));
 a cyclic [15,5,7]5 BCH code, delta=7, b=1 over GF(2)
 gap> CoveringRadius(C);
@@ -265,7 +265,7 @@ gap> CoveringRadius(C);
 gap> UpperBoundCoveringRadiusGriesmerLike(C);
 6
 
-# doc/guava.xml:10985-10992
+# doc/chapters.xml:10798-10805
 gap> C:=CyclicCodes(15,GF(2))[3];
 a cyclic [15,12,1..2]1..3 enumerated code over GF(2)
 gap> CoveringRadius(C);
@@ -273,7 +273,7 @@ gap> CoveringRadius(C);
 gap> UpperBoundCoveringRadiusCyclicCode(C);
 3
 
-# doc/guava.xml:11051-11065
+# doc/chapters.xml:10864-10878
 gap> PrintArray( KrawtchoukMat( 3, 2 ) );
 [ [   1,   1,   1,   1 ],
   [   3,   1,  -1,  -3 ],
@@ -288,7 +288,7 @@ gap> q^( -k ) * KrawtchoukMat( n, q ) * a;
 gap> WeightDistribution( DualCode( C ) );
 [ 1, 0, 0, 0, 7, 0, 0, 0 ]
 
-# doc/guava.xml:11093-11103
+# doc/chapters.xml:10906-10916
 gap> GrayMat(3);
 [ [ 0*Z(2), 0*Z(2), 0*Z(2) ], [ 0*Z(2), 0*Z(2), Z(2)^0 ],
   [ 0*Z(2), Z(2)^0, Z(2)^0 ], [ 0*Z(2), Z(2)^0, 0*Z(2) ],
@@ -299,7 +299,7 @@ gap> G := GrayMat( 4, GF(4) );; Length(G);         # the length of a GrayMat is 
 gap> G[101] - G[100];
 [ 0*Z(2), 0*Z(2), Z(2)^0, 0*Z(2) ]
 
-# doc/guava.xml:11124-11133
+# doc/chapters.xml:10937-10946
 gap> PrintArray(SylvesterMat(2));
 [ [   1,   1 ],
   [   1,  -1 ] ]
@@ -309,7 +309,7 @@ gap> PrintArray( SylvesterMat(4) );
   [   1,   1,  -1,  -1 ],
   [   1,  -1,  -1,   1 ] ]
 
-# doc/guava.xml:11161-11173
+# doc/chapters.xml:10974-10986
 gap> C := HadamardMat(8);; PrintArray(C);
 [ [   1,   1,   1,   1,   1,   1,   1,   1 ],
   [   1,  -1,   1,  -1,   1,  -1,   1,  -1 ],
@@ -322,7 +322,7 @@ gap> C := HadamardMat(8);; PrintArray(C);
 gap> C * TransposedMat(C) = 8 * IdentityMat( 8, 8 );
 true
 
-# doc/guava.xml:11188-11197
+# doc/chapters.xml:11001-11010
 gap> M:=VandermondeMat([Z(5),Z(5)^2,Z(5)^0,Z(5)^3],2);
 [ [ Z(5)^0, Z(5), Z(5)^2 ], [ Z(5)^0, Z(5)^2, Z(5)^0 ],
   [ Z(5)^0, Z(5)^0, Z(5)^0 ], [ Z(5)^0, Z(5)^3, Z(5)^2 ] ]
@@ -332,7 +332,7 @@ gap> Display(M);
  1 1 1
  1 3 4
 
-# doc/guava.xml:11235-11267
+# doc/chapters.xml:11048-11080
 gap> M := Z(2)*[[1,0,0,1],[0,0,1,1]];; PrintArray(M);
 [ [  Z(2)^0,  0*Z(2),  0*Z(2),  Z(2)^0 ],
   [  0*Z(2),  0*Z(2),  Z(2)^0,  Z(2)^0 ] ]
@@ -365,7 +365,7 @@ gap> Display(G);
  . . . . . . . . . . 1 . 1 . 1 1 1 . . . 1 1 1
  . . . . . . . . . . . 1 . 1 . 1 1 1 . . . 1 1
 
-# doc/guava.xml:11284-11293
+# doc/chapters.xml:11097-11106
 gap> IsInStandardForm(IdentityMat(7, GF(2)));
 true
 gap> IsInStandardForm([[1, 1, 0], [1, 0, 1]], false);
@@ -375,7 +375,7 @@ true
 gap> IsInStandardForm(HadamardMat(4));
 false
 
-# doc/guava.xml:11305-11312
+# doc/chapters.xml:11118-11125
 gap> M := [[1,2,3,4],[1,2,3,4]];; PrintArray(M);
 [ [  1,  2,  3,  4 ],
   [  1,  2,  3,  4 ] ]
@@ -383,7 +383,7 @@ gap> PrintArray(PermutedCols(M, (1,2,3)));
 [ [  3,  1,  2,  4 ],
   [  3,  1,  2,  4 ] ]
 
-# doc/guava.xml:11338-11351
+# doc/chapters.xml:11151-11164
 gap> M := Z(9)*[[1,2],[2,1]];; PrintArray(M);
 [ [    Z(3^2),  Z(3^2)^5 ],
   [  Z(3^2)^5,    Z(3^2) ] ]
@@ -397,7 +397,7 @@ gap> VCFM := VerticalConversionFieldMat( M, GF(9) );; PrintArray(VCFM);
 gap> DefaultField( Flat(VCFM) );
 GF(3)
 
-# doc/guava.xml:11381-11394
+# doc/chapters.xml:11194-11207
 gap> M := Z(9)*[[1,2],[2,1]];; PrintArray(M);
 [ [    Z(3^2),  Z(3^2)^5 ],
   [  Z(3^2)^5,    Z(3^2) ] ]
@@ -411,7 +411,7 @@ gap> HCFM := HorizontalConversionFieldMat(M, GF(9));; PrintArray(HCFM);
 gap> DefaultField( Flat(HCFM) );
 GF(3)
 
-# doc/guava.xml:11436-11454
+# doc/chapters.xml:11249-11267
 gap> M := MOLS( 4, 3 );;PrintArray( M[1] );
 [ [  0,  1,  2,  3 ],
   [  1,  0,  3,  2 ],
@@ -430,32 +430,32 @@ gap> PrintArray( M[3] );
 gap> MOLS( 12, 3 );
 false
 
-# doc/guava.xml:11467-11472
+# doc/chapters.xml:11280-11285
 gap> IsLatinSquare([[1,2],[2,1]]);
 true
 gap> IsLatinSquare([[1,2,3],[2,3,1],[1,3,2]]);
 false
 
-# doc/guava.xml:11487-11493
+# doc/chapters.xml:11300-11306
 gap> M := MOLS(4,2);
 [ [ [ 0, 1, 2, 3 ], [ 1, 0, 3, 2 ], [ 2, 3, 0, 1 ], [ 3, 2, 1, 0 ] ],
   [ [ 0, 2, 3, 1 ], [ 1, 3, 2, 0 ], [ 2, 0, 1, 3 ], [ 3, 1, 0, 2 ] ] ]
 gap> AreMOLS(M);
 true
 
-# doc/guava.xml:11528-11531
+# doc/chapters.xml:11341-11344
 gap> CoordinateNorm( HammingCode( 3, GF(2) ), 3 );
 3
 
-# doc/guava.xml:11550-11553
+# doc/chapters.xml:11363-11366
 gap> CodeNorm( HammingCode( 3, GF(2) ) );
 3
 
-# doc/guava.xml:11572-11575
+# doc/chapters.xml:11385-11388
 gap> IsCoordinateAcceptable( HammingCode( 3, GF(2) ), 3 );
 true
 
-# doc/guava.xml:11590-11597
+# doc/chapters.xml:11403-11410
 gap> c := RepetitionCode( 7, GF(2) );;
 gap> ham := HammingCode( 3, GF(2) );;
 gap> d := EvenWeightSubcode( ham );;
@@ -463,34 +463,34 @@ gap> e := ConstantWeightSubcode( ham, 3 );;
 gap> GeneralizedCodeNorm( ham, c, d, e );
 4
 
-# doc/guava.xml:11623-11626
+# doc/chapters.xml:11436-11439
 gap> IsNormalCode( HammingCode( 3, GF(2) ) );
 true
 
-# doc/guava.xml:11662-11668
+# doc/chapters.xml:11475-11481
 gap> CodeWeightEnumerator( ElementsCode( [ [ 0,0,0 ], [ 0,0,1 ],
 > [ 0,1,1 ], [ 1,1,1 ] ], GF(2) ) );
 x_1^3+x_1^2+x_1+1
 gap> CodeWeightEnumerator( HammingCode( 3, GF(2) ) );
 x_1^7+7*x_1^4+7*x_1^3+1
 
-# doc/guava.xml:11687-11692
+# doc/chapters.xml:11500-11505
 gap> CodeDistanceEnumerator( HammingCode( 3, GF(2) ),[0,0,0,0,0,0,1] );
 x_1^6+3*x_1^5+4*x_1^4+4*x_1^3+3*x_1^2+x_1
 gap> CodeDistanceEnumerator( HammingCode( 3, GF(2) ),[1,1,1,1,1,1,1] );
 x_1^7+7*x_1^4+7*x_1^3+1
 
-# doc/guava.xml:11713-11716
+# doc/chapters.xml:11526-11529
 gap> CodeMacWilliamsTransform( HammingCode( 3, GF(2) ) );
 7*x_1^4+1
 
-# doc/guava.xml:11741-11746
+# doc/chapters.xml:11554-11559
 gap> CodeDensity( HammingCode( 3, GF(2) ) );
 1
 gap> CodeDensity( ReedMullerCode( 1, 4 ) );
 14893/2048
 
-# doc/guava.xml:11770-11779
+# doc/chapters.xml:11583-11592
 gap> SphereContent( 15, 0, GF(2) );     # Only one word with distance 0, which is the word itself
 1
 gap> SphereContent( 11, 3, GF(4) );
@@ -500,11 +500,11 @@ a linear [31,26,3]1 Hamming (5,2) code over GF(2)
 gap> ( SphereContent( 31, 1, GF(2) ) * Size(C) ) = 2 ^ 31;
 true
 
-# doc/guava.xml:11803-11806
+# doc/chapters.xml:11616-11619
 gap> Krawtchouk( 2, 0, 3, 2);
 3
 
-# doc/guava.xml:11820-11827
+# doc/chapters.xml:11633-11640
 gap> PrimitiveUnityRoot( GF(2), 15 );
 Z(2^4)
 gap> last^15;
@@ -512,15 +512,15 @@ Z(2)^0
 gap> PrimitiveUnityRoot( GF(8), 21 );
 Z(2^6)^3
 
-# doc/guava.xml:11844-11847
+# doc/chapters.xml:11657-11660
 gap> PrimitivePolynomialsNr(3,4);
 12
 
-# doc/guava.xml:11859-11862
+# doc/chapters.xml:11672-11675
 gap> IrreduciblePolynomialsNr(3,4);
 20
 
-# doc/guava.xml:11880-11890
+# doc/chapters.xml:11693-11703
 gap> a:=Z(4);
 Z(2^2)
 gap> M:=MatrixRepresentationOfElement(a,GF(4));; Display(M);
@@ -531,7 +531,7 @@ Z(2)^0
 gap> M:=MatrixRepresentationOfElement(a,GF(4));; Display(M);
  1
 
-# doc/guava.xml:11924-11935
+# doc/chapters.xml:11737-11748
 gap> P := UnivariatePolynomial( GF(3), Z(3)^0 * [1,0,1,2] );
 -x^3+x^2+Z(3)^0
 gap> RecP := ReciprocalPolynomial( P );
@@ -543,13 +543,13 @@ gap> P := UnivariatePolynomial( GF(3), Z(3)^0 * [1,0,1,2] );
 gap> ReciprocalPolynomial( P, 6 );
 x^6+x^4-x^3
 
-# doc/guava.xml:11963-11968
+# doc/chapters.xml:11776-11781
 gap> CyclotomicCosets( 2, 15 );
 [ [ 0 ], [ 1, 2, 4, 8 ], [ 3, 6, 12, 9 ], [ 5, 10 ], [ 7, 14, 13, 11 ] ]
 gap> CyclotomicCosets( 7, 6 );
 [ [ 0 ], [ 1 ], [ 2 ], [ 3 ], [ 4 ], [ 5 ] ]
 
-# doc/guava.xml:11982-11999
+# doc/chapters.xml:11795-11812
 gap> H := HammingCode(2, GF(5));
 a linear [6,4,3]1 Hamming (2,5) code over GF(5)
 gap> WeightDistribution(H);
@@ -567,24 +567,24 @@ gap> WeightHistogram(H);
 +--------+--+--+--+--
 0  1  2  3  4  5  6
 
-# doc/guava.xml:12019-12025
+# doc/chapters.xml:11832-11838
 gap> L:=[1,2,3,4,3,2,1,5,4,3,2,1];;
 gap> MultiplicityInList(L,1);
 3
 gap> MultiplicityInList(L,6);
 0
 
-# doc/guava.xml:12043-12047
+# doc/chapters.xml:11856-11860
 gap> L:=[1,2,3,4,3,2,1,5,4,3,2,1];;
 gap> MostCommonInList(L);
 1
 
-# doc/guava.xml:12066-12070
+# doc/chapters.xml:11879-11883
 gap> L:=[1,2,3,4];;
 gap> RotateList(L);
 [ 2, 3, 4, 1 ]
 
-# doc/guava.xml:12086-12093
+# doc/chapters.xml:11899-11906
 gap> k:=3;; L:=[1,2,3,4];;
 gap> M:=CirculantMatrix(k,L);;
 gap> Display(M);
@@ -592,7 +592,7 @@ gap> Display(M);
   [  4,  1,  2,  3 ],
   [  3,  4,  1,  2 ] ]
 
-# doc/guava.xml:12144-12152
+# doc/chapters.xml:11957-11965
 gap> F:=GF(11);;
 gap> R2:=PolynomialRing(F,2);;
 gap> vars:=IndeterminatesOfPolynomialRing(R2);;
@@ -601,7 +601,7 @@ gap> poly:=y^2-x*(x^2-1);;
 gap> DegreeMultivariatePolynomial(poly,R2);
 3
 
-# doc/guava.xml:12176-12185
+# doc/chapters.xml:11989-11998
 gap> F:=GF(11);;
 gap> R2:=PolynomialRing(F,["x","y"]);;
 gap> vars:=IndeterminatesOfPolynomialRing(R2);;
@@ -611,7 +611,7 @@ gap> DegreesMultivariatePolynomial(poly,R2);
 [ [ [ x, x, 1 ], [ x, y, 0 ] ], [ [ y^2, x, 0 ], [ y^2, y, 2 ] ], 
   [ [ x^3, x, 3 ], [ x^3, y, 0 ] ] ]
 
-# doc/guava.xml:12218-12230
+# doc/chapters.xml:12031-12043
 gap> F:=GF(11);;
 gap> R2:=PolynomialRing(F,2);;
 gap> vars:=IndeterminatesOfPolynomialRing(R2);;
@@ -624,11 +624,11 @@ gap> Value(f,[x,y],soln); # checking okay
 gap> Value(g,[x,y],soln); # checking okay
 0*Z(11)
 
-# doc/guava.xml:12255-12258
+# doc/chapters.xml:12068-12071
 gap> GuavaVersion();
 "3.23"
 
-# doc/guava.xml:12271-12278
+# doc/chapters.xml:12084-12091
 gap> F:=GF(11);; l := One(F);;
 gap> ZechLog(2*l,8*l,F);
 6
@@ -636,7 +636,7 @@ gap> 8*l+l;(2*l)^(-24);
 Z(11)^6
 Z(11)^6
 
-# doc/guava.xml:12299-12307
+# doc/chapters.xml:12112-12120
 gap> F:=GF(11);;
 gap> R1:=PolynomialRing(F,["a"]);;
 gap> var1:=IndeterminatesOfPolynomialRing(R1);; a:=var1[1];;
@@ -645,7 +645,7 @@ gap> coeffs:=Z(11)^0*[1,2,3,4];
 gap> CoefficientToPolynomial(coeffs,R1);
 Z(11)^2*a^3+Z(11)^8*a^2+Z(11)*a+Z(11)^0
 
-# doc/guava.xml:12328-12348
+# doc/chapters.xml:12141-12161
 gap> F:=GF(11);
 GF(11)
 gap> R1:=PolynomialRing(F,["a"]);;
@@ -666,7 +666,7 @@ b^3*c^7
 gap> DegreesMonomialTerm(m,R3);
 [ 0, 3, 7 ]
 
-# doc/guava.xml:12383-12395
+# doc/chapters.xml:12196-12208
 gap> R2:=PolynomialRing(GF(3),["x1","x2"]);
 GF(3)[x1,x2]
 gap> vars:=IndeterminatesOfPolynomialRing(R2);

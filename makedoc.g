@@ -8,10 +8,9 @@ fi;
 
 AutoDoc(rec(
     scaffold := rec(
-        bib := "guava_bib.xml",
-        MainPage := false,
         TitlePage := false,
+        includes := [ "chapters.xml" ],
+        bib := "guava_bib.xml",
     ),
     extract_examples := true,
-    gapdoc := rec( main := "guava.xml" ),
 ));
