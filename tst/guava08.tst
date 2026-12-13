@@ -10,7 +10,7 @@
 #
 gap> START_TEST("guava08.tst");
 
-# doc/guava.xml:12483-12502
+# doc/chapters.xml:12296-12315
 gap> F:=GF(3);;
 gap> x:= Indeterminate( F, "x" );; pol:= x^2+1;
 x^2+Z(3)^0
@@ -30,7 +30,7 @@ gap> G:=GeneratorMat(C);
 gap> AClosestVectorCombinationsMatFFEVecFFE(G,F,v,1,1);
 [ 0*Z(3), 0*Z(3), 0*Z(3), 0*Z(3), 0*Z(3), Z(3)^0, 0*Z(3), Z(3)^0 ]
 
-# doc/guava.xml:12526-12538
+# doc/chapters.xml:12339-12351
 gap> F:=GF(3);;
 gap> x:= Indeterminate( F, "x" );; pol:= x^2+1;
 x^2+Z(3)^0
@@ -43,7 +43,7 @@ gap> AClosestVectorCombinationsMatFFEVecFFECoords(G,F,v,1,1);
 [ [ 0*Z(3), 0*Z(3), 0*Z(3), 0*Z(3), 0*Z(3), Z(3)^0, 0*Z(3), Z(3)^0 ],
   [ 0*Z(3), 0*Z(3), 0*Z(3), 0*Z(3), 0*Z(3), Z(3)^0 ] ]
 
-# doc/guava.xml:12562-12572
+# doc/chapters.xml:12375-12385
 gap> v:=[ Z(3)^0, Z(3), Z(3)^0, 0*Z(3), Z(3)^0, Z(3)^0, Z(3)^0, Z(3)^0 ];;
 gap> vecs:=[ [ Z(3)^0, 0*Z(3), Z(3)^0, 0*Z(3), 0*Z(3), 0*Z(3), 0*Z(3), 0*Z(3) ],
 >   [ 0*Z(3), Z(3)^0, 0*Z(3), Z(3)^0, 0*Z(3), 0*Z(3), 0*Z(3), 0*Z(3) ],
@@ -54,7 +54,7 @@ gap> vecs:=[ [ Z(3)^0, 0*Z(3), Z(3)^0, 0*Z(3), 0*Z(3), 0*Z(3), 0*Z(3), 0*Z(3) ],
 gap> DistancesDistributionMatFFEVecFFE(vecs,GF(3),v);
 [ 0, 4, 6, 60, 109, 216, 192, 112, 30 ]
 
-# doc/guava.xml:12601-12611
+# doc/chapters.xml:12414-12424
 gap> v:=[ Z(3)^0, Z(3), Z(3)^0, 0*Z(3), Z(3)^0, Z(3)^0, Z(3)^0, Z(3)^0 ];;
 gap> vecs:=[ [ Z(3)^0, 0*Z(3), Z(3)^0, 0*Z(3), 0*Z(3), 0*Z(3), 0*Z(3), 0*Z(3) ],
 >   [ 0*Z(3), Z(3)^0, 0*Z(3), Z(3)^0, 0*Z(3), 0*Z(3), 0*Z(3), 0*Z(3) ],
@@ -65,12 +65,12 @@ gap> vecs:=[ [ Z(3)^0, 0*Z(3), Z(3)^0, 0*Z(3), 0*Z(3), 0*Z(3), 0*Z(3), 0*Z(3) ],
 gap> DistancesDistributionVecFFEsVecFFE(vecs,v);
 [ 0, 0, 0, 0, 0, 4, 0, 1, 1 ]
 
-# doc/guava.xml:12633-12637
+# doc/chapters.xml:12446-12450
 gap> v:=[ Z(3)^0, Z(3), Z(3)^0, 0*Z(3), Z(3)^0, Z(3)^0, Z(3)^0, Z(3)^0 ];;
 gap> WeightVecFFE(v);
 7
 
-# doc/guava.xml:12667-12672
+# doc/chapters.xml:12480-12485
 gap> v1:=[ Z(3)^0, Z(3), Z(3)^0, 0*Z(3), Z(3)^0, Z(3)^0, Z(3)^0, Z(3)^0 ];;
 gap> v2:=[ Z(3), Z(3)^0, Z(3)^0, 0*Z(3), Z(3)^0, Z(3)^0, Z(3)^0, Z(3)^0 ];;
 gap> DistanceVecFFE(v1,v2);

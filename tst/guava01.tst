@@ -10,7 +10,7 @@
 #
 gap> START_TEST("guava01.tst");
 
-# doc/guava.xml:313-316
+# doc/chapters.xml:126-129
 gap> LoadPackage( "guava" );
 true
 
