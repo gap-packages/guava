@@ -1994,7 +1994,11 @@ function(n, q)
     elif not IsPrimeInt(n) then
         Error("n must be a prime");
     elif not IsPrimeInt(q) then
-        Error("q must be a prime");
+        if Length(Set(Factors(q))) <> 1 then
+            Error("q must be a prime or a prime power");
+        else
+            return QRCode(n, GF(q));
+        fi;
     fi;
     m := OrderMod(q,n);
     F := GF(q^m);
@@ -2037,8 +2041,45 @@ function(n, q)
 end);
 
 InstallOtherMethod(QRCode, "modulus, field", true, [IsInt, IsField], 0,
-function(n, F)
-    return QRCode(n, Size(F));
+function(p, F)
+    local q, t, m, Ext, alpha, Q, N, x, q_poly, coeffs, g, C;
+    if IsPrimeInt(Size(F)) then
+        return QRCode(p, Size(F));
+    else
+        if not IsPrimeInt(p) or p = 2 then
+            Error("p must be an odd prime");
+        fi;
+        if not IsField(F) or not IsFinite(F) then
+            Error("F must be a finite field");
+        fi;
+    
+        q := Size(F);
+    
+        if Jacobi(q, p) <> 1 then
+            Error("Size(F) = ", q, " is not a quadratic residue modulo ", p);
+        fi;
+        m := OrderMod(q, p);
+        Ext := GF(q^m);
+    
+        # Primitive p-th root of unity in Ext
+        alpha := PrimitiveRoot(Ext)^((q^m - 1) / p);
+
+        Q := [];
+        N := [1..p];
+        for t in [1..(p-1)/2] do
+            AddSet(Q, t^2 mod p);
+        od;
+        for t in Q do
+            RemoveSet(N, t);
+        od;
+        x := Indeterminate(Ext, "x");
+        q_poly := Product(Q, r -> x - alpha^r);
+        coeffs := List(CoefficientsOfUnivariatePolynomial(q_poly), c -> c^1);
+        g := UnivariatePolynomial(F, coeffs);
+        C := GeneratorPolCode( g, p, "quadratic residue code", GF(q) );
+        # Return the [p, (p+1)/2] augmented QR code over F
+        return C; 
+    fi;       
 end);
 
 InstallOtherMethod(QRCode, "modulus", true, [IsInt], 0,
