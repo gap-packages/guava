@@ -374,7 +374,8 @@ if YouWantThisCode(  43,  15,  13, "cy" ) then
 	GUAVA_TEMP_VAR := [GeneratorPolCode, [[PolyCodeword, [Codeword("1100001011011111110110100001100000000000000")]], 43, GF(2)]];
 fi;
 if YouWantThisCode(  44,   6,  21, "Bel" ) then
-	GUAVA_TEMP_VAR := false;
+	GUAVA_TEMP_VAR := [GeneratorMatCode, [UnpackRowsHex([ "AAAAAAAAAAA", "6666B333333", "1E1E7878F0F", 
+	"1FE07F80FF", "FFFE0007FFF", "1FFFFFFF" ], 44), GF(2)]];
 fi;
 if YouWantThisCode(  45,   8,  20, "BZ" ) then
 	GUAVA_TEMP_VAR := false;
