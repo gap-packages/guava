@@ -1722,8 +1722,13 @@ function(n, start, del, q)
                   [255,79,55], [255,29,95], [255,21,111] ];
 ########### increase size of table? - wdj
     stop := start + del - 2;
+    if stop >= n then
+        Print("This b and delta lead to exponents exceeding n-1.\n");
+        return fail;
+    fi;
     if Gcd(n,q) <> 1 then
-        Error ("n and q must be relative primes");
+        Print("n and q must be relative primes.\n");
+        return fail;
     fi;
     zero := Zero(GF(q));
     m := OrderMod(q,n);
