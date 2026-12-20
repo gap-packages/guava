@@ -2077,7 +2077,7 @@ function(p, F)
         for t in Q do
             RemoveSet(N, t);
         od;
-        x := Indeterminate(Ext, "x");
+        x := Indeterminate(Ext);
         q_poly := Product(Q, r -> x - alpha^r);
         coeffs := List(CoefficientsOfUnivariatePolynomial(q_poly), c -> c^1);
         g := UnivariatePolynomial(F, coeffs);

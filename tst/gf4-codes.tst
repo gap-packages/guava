@@ -34,4 +34,3 @@ a cyclic [65,27,23..29]17..38 BCH code, delta=23, b=22 over GF(4)
 gap> C := BestKnownLinearCode( 65, 46, GF(4) );;
 gap> Display(C);
 a cyclic [65,46,10..14]7..19 BCH code, delta=10, b=61 over GF(4)
-
