@@ -370,7 +370,7 @@ if YouWantThisCode(  65,  28,  19, "Vx" ) then
 	GUAVA_TEMP_VAR := false;
 fi;
 if YouWantThisCode(  65,  46,  10, "BCH" ) then
-	GUAVA_TEMP_VAR := false;
+	GUAVA_TEMP_VAR := [BCHCode, [65, 61, 10, GF(4)]];
 fi;
 if YouWantThisCode(  65,  57,   5, "Ed" ) then
 	GUAVA_TEMP_VAR := false;
