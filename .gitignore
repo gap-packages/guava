@@ -43,3 +43,4 @@
 /tmp/
 
 .vscode/*
+tst/guava*.tst

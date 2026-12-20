@@ -165,6 +165,56 @@ function(code)
     return code!.boundsCoveringRadius;
 end);
 
+InstallMethod(QuickCoveringRadiusBounds, "method for codes", true,
+    [IsCode], 0,
+function(code)
+    local lower, upperBounds, upper, q, dualDimension, useFullBounds, bounds;
+
+    if HasCoveringRadius(code) then
+        return [CoveringRadius(code)];
+    elif IsBound(code!.boundsCoveringRadius) then
+        return code!.boundsCoveringRadius;
+    fi;
+
+    useFullBounds := false;
+    if IsLinearCode(code) then
+        if WordLength(code) > 100 then
+            useFullBounds := true;
+        else
+            q := Size(LeftActingDomain(code));
+            dualDimension := Minimum(
+                [Dimension(code), Redundancy(code)]);
+            useFullBounds := q^dualDimension <= 2^22;
+        fi;
+    elif WordLength(code) * Size(code) <= 2^22 then
+        useFullBounds := true;
+    fi;
+
+    if useFullBounds then
+        bounds := BoundsCoveringRadius(code);
+        return bounds;
+    fi;
+
+    lower := GeneralLowerBoundCoveringRadius(code);
+    upperBounds := [WordLength(code)];
+    if IsLinearCode(code) then
+        Add(upperBounds, UpperBoundCoveringRadiusStrength(code));
+        Add(upperBounds, UpperBoundCoveringRadiusRedundancy(code));
+        if LeftActingDomain(code) = GF(2) and HasMinimumDistance(code) then
+            Add(upperBounds, UpperBoundCoveringRadiusGriesmerLike(code));
+        fi;
+    fi;
+    if IsCyclicCode(code) and LeftActingDomain(code) = GF(2) then
+        Add(upperBounds, UpperBoundCoveringRadiusCyclicCode(code));
+    fi;
+    upper := Minimum(upperBounds);
+
+    if lower > upper then
+        return [0..WordLength(code)];
+    fi;
+    return [lower..upper];
+end);
+
 
 ########################################################################
 ##

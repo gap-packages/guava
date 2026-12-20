@@ -42,6 +42,14 @@ DeclareOperation("BoundsCoveringRadius", [IsCode]);
 
 ########################################################################
 ##
+#F  QuickCoveringRadiusBounds( <code> )
+##
+##  Return covering radius bounds without computing expensive bounds.
+##
+DeclareOperation("QuickCoveringRadiusBounds", [IsCode]);
+
+########################################################################
+##
 #F  SetBoundsCoveringRadius( <code>, <cr> )
 ##  SetBoundsCoveringRadius( <code>, <interval> )
 ##
