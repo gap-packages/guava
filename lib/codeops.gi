@@ -2706,6 +2706,10 @@ Print("\n This is a probabilistic algorithm which may return the wrong answer.\n
    v:=vecs[pos];
    L:=List([1..n],i->OnPoints(i,perms[pos]^(-1)));
    newv:=Codeword(List(L,i->v[L[i]]));
+   #Update the cached upper bound on min wt.
+   if d < C!.upperBoundMinimumDistance then
+        C!.upperBoundMinimumDistance := d;
+   fi;
    return([d,newv]);
 end);
 
