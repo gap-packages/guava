@@ -10153,6 +10153,43 @@ gap> BoundsCoveringRadius( HammingCode( 5, GF(2) ) );
 [ 1 ]
 ]]></Example>
 
+<ManSection>
+<Func Name="QuickCoveringRadiusBounds" Arg=" C "/>
+
+<Description>
+<C>QuickCoveringRadiusBounds</C> reuses an already known covering radius
+or cached bounds. For linear codes of length at most 100, it uses the full
+bounds when <M>q^{\min(k,n-k)} \le 2^{22}</M>, where <M>k</M> is the
+dimension and <M>q</M> is the field size. For longer linear codes, the full
+bounds are used because GUAVA omits the Delsarte calculation at those
+lengths. For unrestricted codes, the full bounds are used when
+<M>n |C| \le 2^{22}</M>. Otherwise, it uses the inexpensive bounds only.
+It does not compute an unknown exact covering radius. Bounds computed by
+the full method are cached; quick estimates are not.
+</Description>
+</ManSection>
+
+<Example><![CDATA[
+gap> C := BCHCode( 17, 3, GF(2) );;
+gap> b := QuickCoveringRadiusBounds(C);;
+gap> b[1] <= b[Length(b)] and b[Length(b)] <= WordLength(C);
+true
+gap> IsBound(C!.boundsCoveringRadius);
+true
+gap> I := IdentityMat(50, GF(2));;
+gap> M := List([1..50], i -> Concatenation(I[i], I[i]));;
+gap> C := GeneratorMatCode(M, "test", GF(2));;
+gap> b := QuickCoveringRadiusBounds(C);;
+gap> b[1] <= b[Length(b)] and b[Length(b)] <= WordLength(C);
+true
+gap> String(C);;
+gap> IsBound(C!.boundsCoveringRadius);
+false
+gap> C!.boundsCoveringRadius := [ 4 .. 6 ];;
+gap> QuickCoveringRadiusBounds(C);
+[ 4 .. 6 ]
+]]></Example>
+
 
 <ManSection>
 <Func Name="IncreaseCoveringRadiusLowerBound" Arg=" C [stopdist] [startword] "/>
