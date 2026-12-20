@@ -2336,7 +2336,7 @@ end);
 InstallMethod(CodeDescription, "method for an unrestricted code",
     true, [IsCode], 0,
 function(C)
-    local n, x, lbmd, ubmd, line;
+    local n, x, lbmd, ubmd, bcr, line;
     line := "a";
     if Int(WordLength(C)/(10^LogInt(WordLength(C),10))) = 8
        or WordLength( C ) = 11 or WordLength( C ) = 18 then
@@ -2352,17 +2352,15 @@ function(C)
         Append( line, Concatenation( lbmd, "..", ubmd ) );
     fi;
     Append( line, ")" );
-    # Call to BoundsCoveringRadius checks HasCoveringRadius first.
-    # No need to repeat here.  Similar for LBMD, UBMD, above.
-    if Length( BoundsCoveringRadius( C ) ) = 1 then
-        SetCoveringRadius(C, BoundsCoveringRadius(C)[1]);
-        Append( line, String( BoundsCoveringRadius(C)[ 1 ] ) );
+    bcr := QuickCoveringRadiusBounds(C);
+    if Length(bcr) = 1 then
+        SetCoveringRadius(C, bcr[1]);
+        Append( line, String(bcr[1]) );
     else
         Append( line, Concatenation(
-                String( BoundsCoveringRadius(C)[ 1 ] ),
+                String(bcr[1]),
                 "..",
-                String( BoundsCoveringRadius(C)[
-                        Length( BoundsCoveringRadius(C) ) ] ) ) );
+                String(bcr[Length(bcr)]) ) );
     fi;
     Append( line, " " );
     if not IsBound( C!.name ) then
@@ -2379,7 +2377,7 @@ end);
 InstallMethod(CodeDescription, "method for linear code",
     true, [IsLinearCode], 0,
 function(C)
-    local lbmd, ubmd, line;
+    local lbmd, ubmd, bcr, line;
     line := "a linear [";
     line := Concatenation( line, String(WordLength(C)), ",",
                     String(Dimension(C)), "," );
@@ -2391,13 +2389,14 @@ function(C)
         Append(line,Concatenation( lbmd, "..", ubmd ) );
     fi;
     Append( line, "]" );
-    if Length( BoundsCoveringRadius( C ) ) = 1 then
-        Append( line, String( BoundsCoveringRadius(C)[ 1 ] ) );
+    bcr := QuickCoveringRadiusBounds(C);
+    if Length(bcr) = 1 then
+        Append( line, String(bcr[1]) );
     else
         Append( line, Concatenation(
-                String( BoundsCoveringRadius(C)[ 1 ] ),
+                String(bcr[1]),
                 "..",
-                String( Maximum( BoundsCoveringRadius(C) ) ) ) );
+                String(bcr[Length(bcr)]) ) );
     fi;
     Append( line, " " );
     if not IsBound( C!.name ) then
@@ -2414,7 +2413,7 @@ end);
 InstallMethod(CodeDescription, "method for cyclic codes",
     true, [IsCyclicCode], 0,
 function(C)
-    local n, x, lbmd, ubmd, line;
+    local n, x, lbmd, ubmd, bcr, line;
     line:="a cyclic [";
     Append( line, Concatenation( String(WordLength(C)), ",",
             String(Dimension(C)), "," ));
@@ -2426,14 +2425,14 @@ function(C)
         Append(line,Concatenation( lbmd, "..", ubmd ) );
     fi;
     Append( line, "]" );
-    if Length( BoundsCoveringRadius( C ) ) = 1 then
-        Append( line, String( BoundsCoveringRadius(C)[ 1 ] ) );
+    bcr := QuickCoveringRadiusBounds(C);
+    if Length(bcr) = 1 then
+        Append( line, String(bcr[1]) );
     else
         Append( line, Concatenation(
-                String( BoundsCoveringRadius(C)[ 1 ] ),
+                String(bcr[1]),
                 "..",
-                String( BoundsCoveringRadius(C)[
-                        Length( BoundsCoveringRadius(C) ) ] ) ) );
+                String(bcr[Length(bcr)]) ) );
     fi;
     Append( line, " " );
     if not IsBound( C!.name ) then
