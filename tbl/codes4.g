@@ -31,13 +31,13 @@ YouWantThisCode := function(n, k, d, ref)
 end;
 
 if YouWantThisCode(   6,   3,   4, "QR" ) then
-	GUAVA_TEMP_VAR := false;
+	GUAVA_TEMP_VAR := [ExtendedCode,[QRCode(5, GF(4))]];
 fi;
 if YouWantThisCode(  12,   6,   6, "QR" ) then
-	GUAVA_TEMP_VAR := false;
+	GUAVA_TEMP_VAR := [ExtendedCode,[QRCode(11, GF(4))]];
 fi;
 if YouWantThisCode(  17,   4,  12, "BCH" ) then
-	GUAVA_TEMP_VAR := false;
+	GUAVA_TEMP_VAR := [BCHCode, [17, 12, 12, GF(4)] ];
 fi;
 if YouWantThisCode(  17,  13,   4, "ovo" ) then
 	GUAVA_TEMP_VAR := false;
@@ -49,7 +49,7 @@ if YouWantThisCode(  18,   9,   8, "MOS" ) then
 	GUAVA_TEMP_VAR := false;
 fi;
 if YouWantThisCode(  20,  10,   8, "QR" ) then
-	GUAVA_TEMP_VAR := false;
+	GUAVA_TEMP_VAR := [ExtendedCode,[QRCode(19, GF(4))]];
 fi;
 if YouWantThisCode(  20,  13,   6, "EB3" ) then
 	GUAVA_TEMP_VAR := false;
@@ -106,7 +106,7 @@ if YouWantThisCode(  30,  11,  13, "DG5" ) then
 	GUAVA_TEMP_VAR := false;
 fi;
 if YouWantThisCode(  30,  15,  12, "QR" ) then
-	GUAVA_TEMP_VAR := false;
+	GUAVA_TEMP_VAR := [ExtendedCode,[QRCode(29, GF(4))]];
 fi;
 if YouWantThisCode(  31,   4,  22, "GH" ) then
 	GUAVA_TEMP_VAR := false;
@@ -160,7 +160,7 @@ if YouWantThisCode(  38,  10,  19, "DaH" ) then
 	GUAVA_TEMP_VAR := false;
 fi;
 if YouWantThisCode(  38,  19,  12, "QR" ) then
-	GUAVA_TEMP_VAR := false;
+	GUAVA_TEMP_VAR := [ExtendedCode,[QRCode(37, GF(4))]];
 fi;
 if YouWantThisCode(  39,   7,  24, "Gu" ) then
 	GUAVA_TEMP_VAR := false;
@@ -217,7 +217,7 @@ if YouWantThisCode(  44,   8,  27, "Zi" ) then
 	GUAVA_TEMP_VAR := false;
 fi;
 if YouWantThisCode(  44,  22,  14, "QR" ) then
-	GUAVA_TEMP_VAR := false;
+	GUAVA_TEMP_VAR := [ExtendedCode,[QRCode(43, GF(4))]];
 fi;
 if YouWantThisCode(  45,   7,  28, "Gu" ) then
 	GUAVA_TEMP_VAR := false;
@@ -358,19 +358,19 @@ if YouWantThisCode(  64,  54,   6, "XBC" ) then
 	GUAVA_TEMP_VAR := false;
 fi;
 if YouWantThisCode(  65,   8,  44, "BCH" ) then
-	GUAVA_TEMP_VAR := false;
+	GUAVA_TEMP_VAR := [BCHCode, [65, 44, 44, GF(4)] ];
 fi;
 if YouWantThisCode(  65,  12,  36, "DaH" ) then
 	GUAVA_TEMP_VAR := false;
 fi;
 if YouWantThisCode(  65,  27,  23, "BCH" ) then
-	GUAVA_TEMP_VAR := false;
+	GUAVA_TEMP_VAR := [BCHCode, [65, 22, 23, GF(4)] ];
 fi;
 if YouWantThisCode(  65,  28,  19, "Vx" ) then
 	GUAVA_TEMP_VAR := false;
 fi;
 if YouWantThisCode(  65,  46,  10, "BCH" ) then
-	GUAVA_TEMP_VAR := false;
+	GUAVA_TEMP_VAR := [BCHCode, [65, 61, 10, GF(4)]];
 fi;
 if YouWantThisCode(  65,  57,   5, "Ed" ) then
 	GUAVA_TEMP_VAR := false;

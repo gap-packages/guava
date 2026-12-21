@@ -1722,10 +1722,10 @@ function(n, start, del, q)
                   [255,79,55], [255,29,95], [255,21,111] ];
 ########### increase size of table? - wdj
     stop := start + del - 2;
-    if stop >= n then
-        Print("This b and delta lead to exponents exceeding n-1.\n");
-        return fail;
-    fi;
+    #if stop >= n then
+    #    Print("This b and delta lead to exponents exceeding n-1.\n");
+    #    return fail;
+    #fi;
     if Gcd(n,q) <> 1 then
         Print("n and q must be relative primes.\n");
         return fail;
@@ -1733,7 +1733,7 @@ function(n, start, del, q)
     zero := Zero(GF(q));
     m := OrderMod(q,n);
     b := PrimitiveUnityRoot(q,n);
-    PowerSet := [start..stop];
+    PowerSet := Set([start..stop], c->c mod n);
     G := Indeterminate(GF(q))^0;
     while Length(PowerSet) > 0 do
         test := PowerSet[1] mod n; ############### changed 8-1-2004
@@ -2077,7 +2077,7 @@ function(p, F)
         for t in Q do
             RemoveSet(N, t);
         od;
-        x := Indeterminate(Ext, "x");
+        x := Indeterminate(Ext);
         q_poly := Product(Q, r -> x - alpha^r);
         coeffs := List(CoefficientsOfUnivariatePolynomial(q_poly), c -> c^1);
         g := UnivariatePolynomial(F, coeffs);
