@@ -534,7 +534,7 @@ same ambient vector space as the elements of a code <Arg>C</Arg>.
 The command <C>Codeword(c,C)</C>
 is the same  as calling  <C>Codeword(c,n,F)</C>, where
 <Arg>n</Arg> is the word length of <Arg>C</Arg>
-and the <Arg>F</Arg> is the ground field of <Arg>C</Arg>.
+and <Arg>F</Arg> is the ground field of <Arg>C</Arg>.
         </Description>
 </ManSection>
 
@@ -833,7 +833,7 @@ codewords expressed as vectors, strings or polynomials,
 although this is not recommended. The
 vector, string  or polynomial is first converted to a codeword, after
 which the normal operation is performed. For this to go right, make sure
-that at least one of the operands is a codeword. Further more, it will
+that at least one of the operands is a codeword. Furthermore, it will
 not work when the right operand is a polynomial. In that case, the
 polynomial operations (<C>FiniteFieldPolynomialOps</C>) are called, instead of
 the codeword operations (<C>CodewordOps</C>).
@@ -990,7 +990,7 @@ and <C>NullWord( C )</C>.
 
 <C>NullWord</C> returns a codeword of length <A>n</A> over the
 field <A>F</A> of only zeros.  The integer
-<A>n</A> must be greater then zero. If
+<A>n</A> must be greater than zero. If
 only a code <Arg>C</Arg> is specified, <C>NullWord</C>
 will return a null word with both the
 word length and the Galois field of <Arg>C</Arg>.
@@ -1161,7 +1161,7 @@ size
 </Index>
 If the minimum distance has not yet been
 calculated, the lower bound and upper bound are printed
-(except in the case where the code is a random linear codes,
+(except in the case where the code is a random linear code,
 where these are not printed for efficiency reasons). So
 
 <Verb>
@@ -1193,10 +1193,10 @@ defined by its <E>generator matrix</E> or <E>parity check matrix</E>.
 <Index>code, linear</Index>
 <Index>parity check matrix</Index>
 By definition,
-the rows of the generator matrix is a basis for
+the rows of the generator matrix are a basis for
 the code (as a vector space over <M>GF(q)</M>).
 By definition,
-the rows of the parity check matrix is a basis for the
+the rows of the parity check matrix are a basis for the
 dual space of the code,
 
 <Display>
@@ -1381,7 +1381,7 @@ The equality operator is also denoted <C>EQ</C>, and
 There is also an inequality operator, &tlt; &tgt;,
 or <C>not EQ</C>.
 <P/>
-Note that codes are equal if and only if their set of elements are equal. Codes
+Note that codes are equal if and only if their sets of elements are equal. Codes
 can also  be compared with objects of other types.  Of course they are
 never equal.
 </Description>
@@ -1959,7 +1959,7 @@ even
 	<Description>
 		<C>IsEvenCode(C)</C> returns `true' if <A>C</A> is a binary
 		linear code which has codewords of even weight--regardless
-		whether or not it is self-orthogonal.
+		of whether or not it is self-orthogonal.
 	</Description>
 </ManSection>
 <Index>code, even</Index>
@@ -2495,7 +2495,7 @@ String(H);
 <C>Display</C> prints the method of construction of code <A>C</A>.
 With this history, in most cases an equal or equivalent code can be
 reconstructed. If <A>C</A> is an unmanipulated code, the result
-is equal to output of the function <C>Print</C> (see
+is equal to the output of the function <C>Print</C> (see
 <Ref Func="Print" Style="Number"/>).
 </Description>
 </ManSection>
@@ -2686,7 +2686,7 @@ word length of <A>C</A>. The check polynomial is
 computed  from the generator polynomial, the generator or parity check
 matrix or the elements of <A>C</A> (if possible), whichever is available.
 <P/>
-If <A>C</A> if not a cyclic code, the function returns an error.
+If <A>C</A> is not a cyclic code, the function returns an error.
 </Description>
 </ManSection>
 
@@ -2972,8 +2972,8 @@ MinimumDistance(C); time;
 		<C>MinimumWeight</C> returns the minimum Hamming weight of a linear
 		code <A>C</A>. At the moment, this function works for binary and
 		ternary codes only. The <C>MinimumWeight</C> function relies on
-		an external executable program which is written in C language. As
-		a consequence, the execution time of <C>MinimumWeight</C> function
+		an external executable program which is written in the C language. As
+		a consequence, the execution time of the <C>MinimumWeight</C> function
 		is faster than that of <Ref Func="MinimumDistance" Style="Number"/>
 		function.
 		<P/>
@@ -2983,7 +2983,7 @@ MinimumDistance(C); time;
 		the constraints of the minimum weight codewords. For example, for a self-orthogonal
 		code over GF(3), the minimum weight codewords have weight that is divisible by
 		3, i.e. 0 mod 3 congruence. Similarly, self-orthogonal codes over GF(2) have
-		codeword weights that are divisible by 4 and even codes over GF(2) have codewords
+		codeword weights that are divisible by 4 and even codes over GF(2) have codeword
 		weights that are divisible by 2. By taking these constraints into account, in many
 		cases, the execution time may be significantly reduced. Consider the minimum
 		Hamming weight enumeration of the <M>[151,45]</M> binary cyclic code (second
@@ -2997,9 +2997,9 @@ MinimumDistance(C); time;
 		<P/>
 		Note that the C source code for this minimum weight computation has not yet
 	    been optimised, especially the code for GF(3), and there are chances to improve
-		the speed of this function. Your contributions are most welcomed.
+		the speed of this function. Your contributions are most welcome.
 		<P/>
-		If you find any bugs on this function, please report it to ctjhai@plymouth.ac.uk.
+		If you find any bugs in this function, please report them to ctjhai@plymouth.ac.uk.
 	</Description>
 </ManSection>
 
@@ -3137,7 +3137,7 @@ Return this weight and codeword.
 This probabilistic algorithm
 is repeated <A>num</A> times (with different random permutations of the
 rows of <M>G</M> each time) and the weight and codeword of the lowest
-occurring weight is taken.
+occurring weight are taken.
 </Description>
 </ManSection>
 
@@ -3212,7 +3212,7 @@ there must be an element <M>c</M> of <A>C</A> with
 <M>d(v,c) \leq r</M>.
 The smallest covering radius of any <M>[n,k]</M> binary
 linear code is denoted <M>t(n,k)</M>. A binary linear code
-with reasonable small covering radius is called a
+with reasonably small covering radius is called a
 <E>covering code</E>.
 <P/>
 If <A>C</A> is  a perfect code (see
@@ -3581,7 +3581,7 @@ and generalized Reed-Solomon have such a special algorithm.
 (The algorithm used for BCH codes is the
 Sugiyama algorithm described, for example, in
 section 5.4.3 of <Cite Key="HP03"/>. A special decoder has
-also being written for the generalized Reed-Solomon code
+also been written for the generalized Reed-Solomon code
 using the interpolation algorithm. For cyclic codes, the
 error-trapping algorithm is used.)
 If <A>C</A> is linear and no special decoder
@@ -3804,7 +3804,7 @@ Decodeword(C,v); time; #uses interpolation decoding...
 
 <Description>
 <C>GeneralizedReedSolomonListDecoder</C> implements
-Sudans list-decoding algorithm
+Sudan's list-decoding algorithm
 (see section 12.1 of <Cite Key="JH04"/>) for ``low rate''
 Reed-Solomon codes.
 It returns the list of all codewords in C which are a distance
@@ -4152,7 +4152,7 @@ gap> StandardArray(RepetitionCode(3));
 
 <Description>
 <C>PermutationDecode</C> performs permutation decoding when possible
-and returns original vector and prints 'fail' when not possible.
+and returns the original vector and prints 'fail' when not possible.
 <P/>
 This uses <C>AutomorphismGroup</C> in the binary case, and
 (the slower) <C>PermutationAutomorphismGroup</C> otherwise, to compute
@@ -4289,7 +4289,7 @@ Generating Unrestricted Codes
 </Heading>
 <Label Name="Generating Unrestricted Codes"/>
 
-In this section we start with functions that creating code from user
+In this section we start with functions that create code from user
 defined matrices or special matrices (see
 <Ref Func="ElementsCode" Style="Number"/>,
 <Ref Func="HadamardCode" Style="Number"/>,
@@ -4303,7 +4303,7 @@ Nordstrom-Robinson code (see
 <Ref Func="NordstromRobinsonCode" Style="Number"/>), respectively.
 <P/>
 Finally, we describe two functions for generating Greedy codes. These are
-codes  that  constructed by gathering codewords from a space (see
+codes  that  are constructed by gathering codewords from a space (see
 <Ref Func="GreedyCode" Style="Number"/> and
 <Ref Func="LexiCode" Style="Number"/>).
 
@@ -4726,7 +4726,7 @@ matrix are mutable.
 <Description>
 <C>CheckMatCode</C> returns a linear code with check matrix
 <A>H</A>. <A>H</A> must be a matrix over Galois field <A>F</A>.
-<A>[name.</A> can contain a short description of
+<A>[name</A> can contain a short description of
 the code. The parity check matrix is the transposed of the nullmatrix of
 the generator matrix of the code. Therefore,
 <M>c\cdot H^T =  0</M> where <M>c</M> is an element of the code.
@@ -4734,7 +4734,7 @@ If <A>H</A> is a <M>r\times n</M>-matrix, the code has word
 length <M>n</M>, redundancy <M>r</M> and dimension <M>n-r</M>.
 <P/>
 If the check matrix does not have full row rank, the linearly dependent
-rows are removed. This is done by the GAP function <C>BaseMat</C>.
+rows are removed. This is done by the GAP function <C>BaseMat</C>
 and results in an equal code. The check matrix can be retrieved with the
 function
 <C>CheckMat</C> (see <Ref Func="CheckMat" Style="Number"/>).
@@ -4947,7 +4947,7 @@ distinct elements of <M>F=GF(q^m)</M>,
 <M>z</M> is a list of length <M>n</M> of nonzero elements
 of <M>GF(q^m)</M>. The parameter <A>t</A>
 determines the designed distance: <M>d  \geq  st + 1</M>.
-The check matrix of this code is the form
+The check matrix of this code is of the form
 <Display>
 H=([\frac{z_i}{(a_i - w_j)^k}]),
 </Display>
@@ -5059,7 +5059,7 @@ gap> AsSSortedList(C);
 <E>Requires the GAP package SONATA</E>
 <P/>
 A group <M>K</M> together with a group of
-automorphism <M>H</M> of <M>K</M> such that the
+automorphisms <M>H</M> of <M>K</M> such that the
 semidirect product <M>KH</M> is a Frobenius group with
 complement <M>H</M> is called a Ferrero pair <M>(K, H)</M>
 in SONATA.
@@ -5078,9 +5078,9 @@ blocks. Hence the rows and the columns of the incidence
 matrix <M>M</M> of the design are always of constant weight.
 <P/>
 <C>FerreroDesignCode</C>
-constructs binary linear code arising from the incidence
+constructs a binary linear code arising from the incidence
 matrix of a design associated to a "Ferrero pair" arising
-from a fixed-point-free (fpf) automorphism groups and Frobenius group.
+from a fixed-point-free (fpf) automorphism group and Frobenius group.
 <P/>
 INPUT: <M>P</M> is a list of prime powers describing an abelian group <M>G</M>.
        <M>m > 0</M> is an integer such that <M>G</M> admits a cyclic fpf
@@ -5171,7 +5171,7 @@ Display(C);
 
 The method <Package>GUAVA</Package> chooses to output the result of a
 <C>RandomLinearCode</C> command is different than other codes.
-For example, the bounds on the minimum distance is not displayed.
+For example, the bounds on the minimum distance are not displayed.
 However, you can use the <C>Display</C> command to print this information.
 This new display method was added in version 1.9 to speed up
 the command (if <M>n</M> is about 80 and
@@ -5343,7 +5343,7 @@ Tombak <Cite Key="GDT91"/>. All these codes are defined by
 check matrices.
 Exact definitions can be found in the article.
 The Gabidulin code, the enlarged Gabidulin code, the Davydov code, the
-Tombak code, and the enlarged Tombak code, correspond with theorem 1,  2,
+Tombak code, and the enlarged Tombak code, correspond with theorems 1,  2,
 3, 4, and 5, respectively in the article.
 <P/>
 Like the Hamming codes, these codes have fixed minimum
@@ -5952,8 +5952,8 @@ for a more general construction.
 		code of length <M>n-1</M> with designed distance <M>d-1</M>
 		and then returns the code which is extended by adding an
 		overall parity-check symbol. The motivation for creating this
-		function is calling <Ref Func="ExtendedCode" Style="Number"/>
-		function over a Reed-Solomon code will take considerably long
+		function is that calling <Ref Func="ExtendedCode" Style="Number"/>
+		function over a Reed-Solomon code will take a considerably long
 		time.
 	</Description>
 </ManSection>
@@ -6386,7 +6386,7 @@ Display(C);
 		Given the input parameters <A>q</A>, <A>m</A> and <A>k</A>,
 		this function returns a <M>[q^m + 1, k, q^m - k + 2]</M>
 		cyclic MDS code over GF(<M>q^m</M>). If <M>q^m</M> is even,
-		any value of <M>k</M> can be used, otherwise only odd value
+		any value of <M>k</M> can be used, otherwise only an odd value
 		of <M>k</M> is accepted.
 	</Description>
 </ManSection>
@@ -6618,7 +6618,7 @@ the interpolation algorithm described in section 5.2 of Justesen and Hoholdt
 <Ref Func="Decode" Style="Number"/> and
 <Ref Func="Decodeword" Style="Number"/> for more details.
 <P/>
-The weighted version has implemented with the option
+The weighted version has been implemented with the option
 <C>GeneralizedReedSolomonCode(P,k,R,wts)</C>,
 where <M>wts = [v_1, ..., v_n]</M> is a sequence of <M>n</M>
 non-zero elements from the base field <M>F</M> of <A>R</A>.
@@ -6680,7 +6680,7 @@ This code <M>C</M> is constructed using the command
 When <M>Pts</M> is the set of all <M>q^d</M> points in <M>F^d</M>
 then the command <C>GeneralizedReedMuller(d,r,F)</C> yields the code.
 When <M>Pts</M> is the set of all <M>(q-1)^d</M> points with no
-coordinate equal to <M>0</M> then this is can be constructed
+coordinate equal to <M>0</M> then this can be constructed
 using the <C>ToricCode</C> command (as a special case).
 <P/>
 This command returns a "record" object <C>C</C>
@@ -6992,7 +6992,7 @@ abelian group generated by the <M>F</M>-rational affine
 points on the curve. The <E>support</E>
 <Index>support</Index>
 of a divisor <M>D</M> is simply the set of points
-which occurs in the sum defining <M>D</M> with
+which occur in the sum defining <M>D</M> with
 non-zero ``multiplicity''.
 The data structure for a divisor on an affine plane curve
 is a record having the following components:
@@ -7224,7 +7224,7 @@ If <M>G</M> leaves <M>D</M> unchanged (it may permute the
 points in the support of <M>D</M> but must preserve
 their sum in <M>D</M>) then the Riemann-Roch space
 <M>L(D)</M> is a <M>G</M>-module. The commands in this section help explore
-the <M>G</M>-module structure of <M>L(D)</M> in the case then the ground field
+the <M>G</M>-module structure of <M>L(D)</M> in the case when the ground field
 <M>F</M>  is finite.
 
 
@@ -7407,10 +7407,10 @@ DivisorOfRationalFunctionP1(B[11],R2).support;
 <Description>
 The arguments are a <M>2\times 2</M> matrix <M>A</M>
 with entries in a field <M>F</M>
-and a polynomial ring <A>R</A>of
+and a polynomial ring <A>R</A> of
 one variable, say <M>F[x]</M>.
 This function returns the linear fractional
-transformatio associated to <A>A</A>.
+transformation associated to <A>A</A>.
 These transformations can be composed with each other
 using GAP's <C>Value</C> command.
 
@@ -7454,7 +7454,7 @@ returns true.
 <Func Name="IsActionMoebiusTransformationOnDivisorDefinedP1 " Arg ="A,D "/>
 
 <Description>
-Returns true of none of the points in the support of the
+Returns true if none of the points in the support of the
 divisor <A>D</A> is the pole of the M&#xf6;bius transformation.
 
 <Example><![CDATA[
@@ -7939,7 +7939,7 @@ the decoding complexity for the technology back then, these
 codes were forgotten. Not until the late 1990s, these codes
 were rediscovered and research results have shown that LDPC
 codes can achieve near Shannon's capacity performance provided
-that their block length is long enough and soft-decision
+that their block length is long enough and a soft-decision
 iterative decoder is employed. Note that the bit-flipping
 decoder (see <C>BitFlipDecoder</C>) is a hard-decision
 decoder and hence capacity achieving performance cannot
@@ -8005,7 +8005,7 @@ H = |      .     |     .      |  .  |       .      |,
 	of <M>a</M> and <M>b</M> are <M>k</M> and <M>j</M>
 	respectively. Note that the integers <M>a</M> and <M>b</M>
 	can always be found provided that <M>k</M> and <M>j</M>
-	respectively divide <M>\phi(m)</M>. Having obtain integers
+	respectively divide <M>\phi(m)</M>. Having obtained integers
 	<M>a</M> and <M>b</M>, construct the following <M>j \times k</M>
 	matrix <M>P</M> so that the element at row <M>s</M> and
 	column <M>t</M> is given by <M>P(s,t) = a^tb^s</M>, i.e.
@@ -8195,7 +8195,7 @@ length.
 <C>PuncturedCode</C> punctures <A>C</A> in the last column,
 and returns the result. Puncturing is done simply by cutting
 off the last column from each codeword. This means the word length
-decreases by one. The minimum distance in general also decrease by one.
+decreases by one. The minimum distance in general also decreases by one.
 <P/>
 This command can also be called with the syntax
 <C>PuncturedCode( C, L )</C>. In this case,
@@ -8244,7 +8244,7 @@ although in general this does not result in the old code.
 of <A>C</A>, consisting of all codewords of <A>C</A> with even
 weight. If <A>C</A> is a linear code and
 contains words of odd weight, the resulting code  has a dimension of one
-less.  The minimum distance always increases with one if it was odd. If
+less.  The minimum distance always increases by one if it was odd. If
 <A>C</A> is a binary cyclic code, and <M>g(x)</M> is its
 generator polynomial, the even weight subcode either has
 generator polynomial <M>g(x)</M> (if <M>g(x)</M> is
@@ -8596,7 +8596,7 @@ is not exactly the inverse function.
 		<A>C</A> by taking the first <M>k - s</M> rows of
 		the generator matrix of <A>C</A>, where <M>k</M>
 		is the dimension of <A>C</A>. The integer <A>s</A>
-		may be omitted and in this case it is assumed as 1.
+		may be omitted and in this case it is assumed to be 1.
 	</Description>
 </ManSection>
 
@@ -8791,7 +8791,7 @@ Output: The linear code generated by <M>Tr_{E/F}(c)</M>, for all <M>c \in C</M>.
 trace map. If the field of <A>C</A> is <M>GF(q^m)</M>,
 the returned code has field <M>GF(q)</M>.
 <P/>
-Very slow. It does not seem to be easy to related the parameters of the
+Very slow. It does not seem to be easy to relate the parameters of the
 trace code to the original except in the ``Galois closed'' case.
 </Description>
 </ManSection>
@@ -9302,8 +9302,8 @@ f;
 <Description>
 <C>BlockwiseDirectSumCode</C> returns a subcode of the direct sum
 of <A>C1</A> and <A>C2</A>. The fields of <A>C1</A> and
-<A>C2</A> must be same.  The lists <A>L1</A> and <A>L2</A>
-are two equally long with elements from the ambient vector spaces
+<A>C2</A> must be the same.  The lists <A>L1</A> and <A>L2</A>
+are two equally long lists with elements from the ambient vector spaces
 of <A>C1</A> and <A>C2</A>,  respectively, <E>or</E>
 <A>L1</A> and <A>L2</A> are two equally long lists containing codes.
 The union of the codes in <A>L1</A> and <A>L2</A> must be
@@ -9500,7 +9500,7 @@ History(CXX);
 		with parameter <M>[ n \times N, \sum_{i=1}^t e_i \times K_i,
 			\min_{i=1,\ldots,t}\{d_i \times D_i\} ]</M> over GF(<M>q</M>).
 		<P/>
-		Note that the set of inner codes must satisfy chain condition, i.e.
+		Note that the set of inner codes must satisfy the chain condition, i.e.
 		<M>I_1 = [n, k_1, d_1] \subset I_2=[n, k_2, d_2] \subset \ldots \subset
 			I_t=[n, k_t, d_t]</M> where <M>0=k_0 &lt; k_1 &lt; k_2 &lt; \ldots &lt; k_t</M>.
 		The dimension of the inner codes must satisfy the condition <M>e_i = k_i - k_{i-1}</M>,
@@ -10323,7 +10323,7 @@ CoveringRadius(C);
 
 <Description>
 <C>GeneralLowerBoundCoveringRadius</C> returns a lower bound on the covering
-radius of <A>C</A>. It uses as many functions which names start with
+radius of <A>C</A>. It uses as many functions whose names start with
 <C>LowerBoundCoveringRadius</C> as possible to find the best known lower bound
 (at least that <Package>GUAVA</Package> knows of)
 together with tables for the covering
@@ -10350,7 +10350,7 @@ CoveringRadius(C);
 
 <Description>
 <C>GeneralUpperBoundCoveringRadius</C> returns an upper bound on the
-covering radius of <A>C</A>. It uses as many functions which
+covering radius of <A>C</A>. It uses as many functions whose
 names start with <C>UpperBoundCoveringRadius</C>
 as possible to find the best known upper bound
 (at least that <Package>GUAVA</Package> knows of).
@@ -10769,7 +10769,7 @@ where all codewords have a zero). If the remaining code  has
 (i.e. each coordinate contains each element of the field an equal number
 of times), then it returns <M>\frac{q-1}{q}m + (n-m)</M>
 (where <M>q</M> is the size of the field and <M>m</M> is
-the length of punctured code), otherwise it returns <M>n</M>.
+the length of the punctured code), otherwise it returns <M>n</M>.
 This bound works for all codes.
 </Description>
 </ManSection>
@@ -11062,7 +11062,7 @@ We say that a <M>k\times n</M> matrix is in <E>standard form</E>
 if it is equal to the block matrix <M>(I\ |\ A)</M>, for
 some <M>k\times (n-k)</M> matrix <M>A</M> and where
 <M>I</M> is the <M>k\times k</M> identity matrix.
-It follows from a basis result in linear algebra that,
+It follows from a basic result in linear algebra that,
 after a possible permutation of the columns,
 using elementary row operations, every matrix can be
 reduced to standard form.
@@ -11635,7 +11635,7 @@ true
 <C>Krawtchouk</C> returns the Krawtchouk number
 <M>K_{k}(i)</M>.  <A>q</A> must be a prime power, <A>n</A>
 must be a positive integer,  <A>k</A> must be a non-negative
-integer less then or equal to <A>n</A> and <A>i</A> can be any
+integer less than or equal to <A>n</A> and <A>i</A> can be any
 integer. (See
 <Ref Func="KrawtchoukMat" Style="Number"/>).
 This number is the value at <M>x=i</M> of the polynomial
@@ -12053,7 +12053,7 @@ Input:
 <A>L</A> is a list of linear forms in the variables <A>vars</A>.
 <P/>
 Output:
-the solution of the system, if its unique.
+the solution of the system, if it's unique.
 <P/>
 The procedure is straightforward:
 Find the associated matrix <M>A</M>,

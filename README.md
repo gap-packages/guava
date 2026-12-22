@@ -30,7 +30,7 @@ backtrack programs which compute code automorphism groups
 may need to be compiled (see below).
 
 If GUAVA is not present (a call to `LoadPackage("guava")`
-fails at a GAP prompt.)  You may need to install GUAVA (as
+fails at a GAP prompt),  you may need to install GUAVA (as
 a GAP4 Package) as a separate step.  Unpack the archive
 file in a directory in the `pkg` hierarchy of your version
 of GAP4. (This  might be the `pkg` directory of the GAP4
@@ -47,7 +47,7 @@ For Windows machines it will probably be necessary to
 install additional software -- instructions are available
 at the Guava website.
 
-In a UNIX or MacOS environment.  You should proceed as
+In a UNIX or MacOS environment,  you should proceed as
 follows:
 
 Go to the  newly  created  `guava`  directory  and  call

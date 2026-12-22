@@ -141,7 +141,7 @@ the GUAVA package.
 - Changes to the test suite:  moved test files to a separate "tst"
   subdirectory,  added "decoding.tst" file which includes thorough tests
   of decoding algorithms, modified "guava.tst" so that randomization of
-  input values does not effect output. Added "hadamard.tst" for testing the
+  input values does not affect output. Added "hadamard.tst" for testing the
   construction of Hadamard matrices
 - Rewrite of the algorithms for constructing Hadamard matrices.  Hadamard
   matrices can be constructed using Sylvester's and Paley's (type I and II)
@@ -264,7 +264,7 @@ as 2.7. This branch is used in SAGE (sage.scipy.org).
 
 - Cen Tjhai ("CJ") added as author.
 - cjt: Complete rewrite of the files in the tbl subdirectory.
-  There are (as of May 11, 2006) as updated as Brouwer's
+  They are (as of May 11, 2006) as updated as Brouwer's
   online tables (www.win.tue.nl/~aeb/voorlincod.html).
 - cjt: Created two functions in codeman.g*, SubCode and
   ConstructionB2Code. The ConstructionB2Code function is empty
@@ -279,7 +279,7 @@ as 2.5. This branch is used in SAGE (sage.scipy.org).
 
 ## 2.5 (2006-01)
 
-- Fixed undesired feature in Decodeword (spotten by Cayanne
+- Fixed undesired feature in Decodeword (spotted by Cayanne
   McFarlane).
 - Added MinimumWeightWords to manual; modified GAP code
   for MinimumWeightWords to speed it up.
