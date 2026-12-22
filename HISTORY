@@ -19,7 +19,7 @@ Versions of GUAVA from 1.6 to 3.9 were maintained by David Joyner.
 Starting with Versions 2.5/2.6, GUAVA was forked: the "odd versions"
 (e.g., 2.5) include the code of J. S. Leon mentioned above (which is not
 licensed under the GPL at the time). The "even versions" (e.g., 2.6) 
-were entirely GPL'd, but were otherwise are basically the same as the 
+were entirely GPL'd, but were otherwise basically the same as the 
 previous "odd version" (i.e., "2.6 = 2.5 - non-GPL'd code"). 
 
 Starting with Versions 2.7/2.8, Cen Tjhai, a PhD student in the
@@ -27,7 +27,7 @@ School of Computing, Communications & Electronics at the University of
 Plymouth, was added as an author. He completely updated the tables,
 which had not been updated since 1998, and added some new functions.
 
-Starting with Versions 3.0, Robert Miller, a PhD student in the
+Starting with Version 3.0, Robert Miller, a PhD student in the
 Department of Mathematics at the University of Washington in Seattle, 
 and Tom Boothby, (then) an undergraduate in the same department, 
 were added as authors. They both revised Leon's code,

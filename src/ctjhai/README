@@ -5,7 +5,7 @@
 
   2. This code is provided as is. Bugs may be reported to the
      author (ctjhai@plymouth.ac.uk), but bear in mind that the
-     author has no duty to remedy for the deficiencies of the
+     author has no duty to remedy the deficiencies of the
      program.
 
   3. Contributions towards this program are greatly appreciated,
@@ -20,7 +20,7 @@ This directory contains the source code for computing the minimum
 Hamming weight of linear codes over GF(2) and GF(3). The executable
 minimum-weight is called within GUAVA by the MinimumWeight function.
 
-This code is known to run in the following platforms:
+This code is known to run on the following platforms:
    o X11 under Mac OS X (PowerPC) - 32 bit machine
    o Windows XP running Cygwin - 32 bit machine
    o Linux 2.6 - 32 bit machine
