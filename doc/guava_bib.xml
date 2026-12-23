@@ -25,6 +25,7 @@
   <volume>52</volume>
   <number>7</number>
   <pages>3210-3219</pages>
+  <doi>10.1109/TIT.2006.876244</doi>
 </article></entry>
 <entry id="GDT91"><article>
   <author>
@@ -39,6 +40,7 @@
   <volume>37</volume>
   <number>1</number>
   <pages>219-224</pages>
+  <doi>10.1109/18.61146</doi>
 </article></entry>
 <entry id="Gao03"><incollection>
   <author>
@@ -56,6 +58,7 @@
   </editor>  
   <pages>55-68</pages>
   <address>Boston, MA</address>
+  <doi>10.1007/978-1-4757-3789-9_5</doi>
 </incollection></entry>
 <entry id="GG03"><book>
   <author>
@@ -77,6 +80,7 @@
   <volume>31</volume>
   <number>3</number>
   <pages>385-401</pages>
+  <doi>10.1109/TIT.1985.1057039</doi>
 </article></entry>
 <entry id="Han99"><incollection>
   <author>
@@ -94,6 +98,7 @@
   </editor>  
   <pages>132-142</pages>
   <address>Berlin Heidelberg</address>
+  <doi>10.1007/978-3-642-57189-3_12</doi>
 </incollection></entry>
 <entry id="He72"><article>
   <author>
@@ -106,6 +111,7 @@
   <number>2</number>
   <pages>292-297</pages>
   <month>March</month>
+  <doi>10.1109/TIT.1972.1054760</doi>
 </article></entry>
 <entry id="HP03"><book>
   <author>
@@ -115,6 +121,7 @@
   <title>Fundamentals of error-correcting codes</title>
   <publisher><value key="camup"/></publisher>
   <year>2003</year>
+  <doi>10.1017/CBO9780511807077</doi>
 </book></entry>
 <entry id="Jo04"><article>
   <author>
@@ -126,6 +133,7 @@
   <volume>15</volume>
   <number>1</number>
   <pages>63-79</pages>
+  <doi>10.1007/s00200-004-0152-x</doi>
 </article></entry>
 <entry id="JH04"><book>
   <author>
@@ -136,6 +144,7 @@
   <publisher><value key="eurmathsoc"/></publisher>
   <year>2004</year>
   <series><value key="emstmath"/></series>
+  <doi>10.4171/001</doi>
 </book></entry>
 <entry id="Leon82"><article>
   <author>
@@ -148,6 +157,7 @@
   <number>3</number>
   <pages>496-511</pages>
   <month>May</month>
+  <doi>10.1109/TIT.1982.1056498</doi>
 </article></entry>
 <entry id="Leon88"><article>
   <author>
@@ -161,6 +171,7 @@
   <number>5</number>
   <pages>1354-1359</pages>
   <month>September</month>
+  <doi>10.1109/18.21270</doi>
 </article></entry>
 <entry id="Leon91"><article>
   <author>
@@ -173,6 +184,7 @@
   <volume>12</volume>
   <number>4-5</number>
   <pages>533-583</pages>
+  <doi>10.1016/S0747-7171(08)80103-4</doi>
 </article></entry>
 <entry id="MS83"><book>
   <author>
@@ -218,6 +230,7 @@
   <volume>23</volume>
   <number>4</number>
   <pages>401-417</pages>
+  <doi>10.1007/s00373-007-0731-2</doi>
 </article></entry>
 <entry id="Sloane72"><article>
   <author>
@@ -232,6 +245,7 @@
   <number>4</number>
   <pages>503-510</pages>
   <month>July</month>
+  <doi>10.1109/TIT.1972.1054833</doi>
 </article></entry>
 <entry id="Alltop84"><article>
   <author>
@@ -308,5 +322,6 @@
   <number>12</number>
   <pages>2966-2984</pages>
   <month>December</month>
+  <doi>10.1109/TIT.2004.838370</doi>
 </article></entry>
 </file>
