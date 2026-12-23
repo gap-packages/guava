@@ -145,7 +145,7 @@ XBC	:= ["%R Extended BCH code"],
 Ja	:= ["%A D.B. Jaffe",
 	    "%T Binary linear codes: new results on nonexistence",
 	    "%D 1996",
-	    "%O http://www.math.unl.edu/~djaffe/codes/code.ps.gz"],
+	    "%O https://web.archive.org/web/19980707123442/http://www.math.unl.edu/~djaffe/codes/code.ps.gz"],
 
 CS	:= ["%A Y. Cheng & N.J.A. Sloane",
 	    "%T Codes from symmetry groups",

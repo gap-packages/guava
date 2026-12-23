@@ -142,7 +142,7 @@ starting with version 3.10, <Package>GUAVA</Package> has been maintained
 by Joe Fields.
 For further details, see the CHANGES.md file in the
 <Package>GUAVA</Package> directory, also available at
-<URL>https://gap-packages.github.io/guava/CHANGES.guava</URL>.
+<URL>https://github.com/gap-packages/guava/blob/master/CHANGES.md</URL>.
    <P/>
 <P/>This documentation was prepared with the
 <Package>GAPDoc</Package> package of Frank L&#xfc;beck and Max Neunh&#xf6;ffer.
