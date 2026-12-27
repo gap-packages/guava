@@ -1993,7 +1993,7 @@ end);
 
 InstallMethod(QRCode, "modulus, fieldsize", true, [IsInt, IsInt], 0,
 function(n, q)
-    local m, b, Q, N, t, g, lower, upper, C, F, coeffs;
+    local m, b, Q, N, t, g, lower, upper, C, F, coeffs, i, gp, v, sr, c;
     if Jacobi(q,n) <> 1 then
         Error("q must be a quadratic residue modulo n");
     elif not IsPrimeInt(n) then
@@ -2005,25 +2005,66 @@ function(n, q)
             return QRCode(n, GF(q));
         fi;
     fi;
-    m := OrderMod(q,n);
-    F := GF(q^m);
-    b := PrimitiveUnityRoot(q,n);
     Q := [];
-    N := [1..n];
+    N := [1..n-1];
     for t in [1..n-1] do
         AddSet(Q, t^2 mod n);
     od;
     for t in Q do
         RemoveSet(N, t);
     od;
-    g := Product(Q,
-      i -> LaurentPolynomialByCoefficients(ElementsFamily(FamilyObj(F)),
-                            [-b^i, b^0], 0)  );
-    coeffs := CoefficientsOfLaurentPolynomial(g);
-    coeffs := ShiftedCoeffs(coeffs[1], coeffs[2]);
-    C := GeneratorPolCode( LaurentPolynomialByCoefficients(
-                    ElementsFamily(FamilyObj(GF(q))), coeffs, 0),
-                n, "quadratic residue code", GF(q) );
+    if q=2 then
+        coeffs:=NullVector(n,GF(2));
+        for i in Q do
+            coeffs[i+1]:=One(GF(2));
+        od;
+        gp:=UnivariatePolynomial(GF(2),coeffs,Indeterminate(GF(2)));
+        v:=Value(gp,One(GF(2)));
+        if v <> One(GF(2)) then
+            gp := gp + One(GF(2));
+        fi;
+        C := GeneratorPolCode( gp, n, "quadratic residue code",  GF(2));
+    elif (q<>2 and IsPrime(q)) then
+        coeffs:=NullVector(n,GF(q));
+        for i in Q do
+            coeffs[i+1]:=One(GF(q));
+        od;
+        gp:=UnivariatePolynomial(GF(q),coeffs,Indeterminate(GF(q)));
+        #find a square root of n in (mod q) arithmetic
+        sr:=-1;
+        for i in [0..q-1] do
+            if n mod 4 = 1 then
+                if i^2 mod q = n mod q then
+                    sr:=i;
+                fi;
+            else
+                if i^2 mod q = -n mod q then
+                    sr:=i;
+                fi;
+            fi;
+        od;
+        if sr = -1 then
+            return fail;
+        fi;
+        
+        c:= (1+sr)/2 mod q;
+        
+        gp := gp + c*One(GF(q));
+
+        C := GeneratorPolCode( gp, n, "quadratic residue code",  GF(q));
+    else
+        m := OrderMod(q,n);
+        F := GF(q^m);
+        b := PrimitiveUnityRoot(q,n);
+        g := Product(Q,
+        i -> LaurentPolynomialByCoefficients(ElementsFamily(FamilyObj(F)),
+                                [-b^i, b^0], 0)  );
+        coeffs := CoefficientsOfLaurentPolynomial(g);
+        coeffs := ShiftedCoeffs(coeffs[1], coeffs[2]);
+        C := GeneratorPolCode( LaurentPolynomialByCoefficients(
+                        ElementsFamily(FamilyObj(GF(q))), coeffs, 0),
+                    n, "quadratic residue code", GF(q) );
+    fi;
     if RootInt(n)^2 = n then
         lower := RootInt(n);
     else
@@ -2273,11 +2314,12 @@ end);
 InstallMethod(TernaryGolayCode, "only method", true, [], 0,
 function()
     local p, C;
-    p := LaurentPolynomialByCoefficients(ElementsFamily(FamilyObj(GF(3))),
-                Z(3)^0*[2,0,1,2,1,1], 0);
-    C := CyclicCodeByGenerator(GF(3), 11, Codeword(p));
+    #p := LaurentPolynomialByCoefficients(ElementsFamily(FamilyObj(GF(3))),
+    #            Z(3)^0*[2,0,1,2,1,1], 0);
+    #C := CyclicCodeByGenerator(GF(3), 11, Codeword(p));
+    C:=QRCode(11,3);
     C!.name := "ternary Golay code";
-    SetGeneratorPol(C, p);
+    #SetGeneratorPol(C, p);
     SetRedundancy(C, 5);
     SetDimension(C, 6);
     SetSize(C, 3^6);
