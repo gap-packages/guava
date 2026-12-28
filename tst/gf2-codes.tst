@@ -55,6 +55,6 @@ a linear [104,52,12..20]13..52 extended code of
 a cyclic [103,52,11..24]13..38 quadratic residue code over GF(2)
 gap> C=D;
 false
-C:=QRCode(7,9);;
-Display(C);
+gap> C:=QRCode(7,9);;
+gap> Display(C);
 a cyclic [7,4,1..4]2..3 quadratic residue code over GF(9)
