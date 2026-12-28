@@ -40,7 +40,7 @@ if YouWantThisCode(  17,   4,  12, "BCH" ) then
 	GUAVA_TEMP_VAR := [BCHCode, [17, 12, 12, GF(4)] ];
 fi;
 if YouWantThisCode(  17,  13,   4, "ovo" ) then
-	GUAVA_TEMP_VAR := false;
+	GUAVA_TEMP_VAR := [DualCode, [BCHCode(17,12,12,GF(4))]];
 fi;
 if YouWantThisCode(  18,   6,  10, "Gu" ) then
 	GUAVA_TEMP_VAR := false;
